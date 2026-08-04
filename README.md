@@ -4,7 +4,7 @@ A Laravel 12, Inertia, React, and Tailwind CSS application for managing leads.
 
 ## Time Taken
 
-Approximately 4.30 hours.
+Approximately 4 hours.
 
 ## PHP & Node Versions
 
