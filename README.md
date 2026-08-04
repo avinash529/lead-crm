@@ -147,14 +147,6 @@ Important files:
 - `resources/js/Pages/Leads/Index.jsx`
 - `resources/js/Components/LeadForm.jsx`
 
-## Development Rules
-
-- Do not use API routes for basic Inertia pages.
-- Do not skip validation. Use Form Request classes for create, update, and filter inputs.
-- Do not put business logic in React. React should render server-provided data/options.
-- Do not hardcode business values in pages/components. Use enums or constants.
-- Do not pass filter parameters in the URL. Lead filters are validated and stored in the session.
-
 ## Lead Filters
 
 Lead filters are submitted to the web route `leads.filters.store` and saved under the session key defined in `LeadFilters::SESSION_KEY`.
